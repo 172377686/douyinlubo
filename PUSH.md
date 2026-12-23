@@ -1,6 +1,6 @@
 # 推送到 GitHub
 
-本压缩包内是一个已 `git init` 且含一次提交的完整仓库（分支 `main`，提交 `5a8bcce`）。解压后执行：
+本压缩包内是一个已 `git init` 且含完整提交历史的仓库（分支 `main`）。解压后执行：
 
 ```bash
 cd github-push

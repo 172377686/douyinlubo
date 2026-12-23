@@ -1,0 +1,21 @@
+apply plugin: 'com.android.application'
+
+android {
+    namespace 'com.yuanbao.liverec'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.yuanbao.liverec'
+        minSdk 26
+        targetSdk 36
+        versionCode 8
+        versionName '1.7'
+    }
+
+    buildTypes {
+        release { minifyEnabled false }
+    }
+}
+
+dependencies {
+}

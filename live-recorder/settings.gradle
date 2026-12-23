@@ -1,0 +1,13 @@
+pluginManagement {
+    repositories {
+        maven { url = uri('https://mirrors.tencent.com/nexus/repository/maven-public/') }
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+        maven { url = uri('https://mirrors.tencent.com/nexus/repository/maven-public/') }
+    }
+}
+rootProject.name = 'LiveRecorder'
+include ':app'

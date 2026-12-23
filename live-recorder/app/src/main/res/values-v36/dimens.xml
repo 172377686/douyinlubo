@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 仅 Android 16+：Material 3 Expressive 的大圆角与更舒展的顶部呼吸空间 -->
+<resources>
+    <dimen name="card_radius">30dp</dimen>
+    <dimen name="btn_radius">22dp</dimen>
+    <dimen name="input_radius">18dp</dimen>
+    <dimen name="top_extra">36dp</dimen>
+    <dimen name="section_gap">16dp</dimen>
+</resources>

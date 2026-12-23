@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_pad">24dp</dimen>
+    <dimen name="content_width">-1px</dimen>
+    <dimen name="top_extra">28dp</dimen>
+    <dimen name="bottom_extra">32dp</dimen>
+    <dimen name="card_radius">24dp</dimen>
+    <dimen name="card_pad">18dp</dimen>
+    <dimen name="section_gap">14dp</dimen>
+    <dimen name="title_size">28sp</dimen>
+    <dimen name="btn_height">50dp</dimen>
+    <dimen name="btn_radius">16dp</dimen>
+    <dimen name="input_radius">14dp</dimen>
+</resources>

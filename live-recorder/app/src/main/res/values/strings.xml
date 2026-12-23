@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">m3u8 录制</string>
+    <string name="start">3  开始录制</string>
+    <string name="stop">4  停止并封口</string>
+    <string name="status_idle">按下方 1→4 顺序操作：先解析并填入真实地址，再开始录制</string>
+    <string name="save_dir">保存位置：Movies/抖音直播/（文件平铺，按时间戳命名）</string>
+    <string name="channel_name">HLS 录制服务</string>
+    <string name="url_hint">真实地址：https://…/index.m3u8 或 .flv</string>
+    <string name="paste">2  从剪贴板填入</string>
+    <string name="save_addr">存入地址簿</string>
+    <string name="addr_book">地址簿</string>
+    <string name="open_web">1  解析真实地址（站内打开）</string>
+    <string name="changelog">历史更新说明</string>
+    <string name="keepalive">后台保活设置</string>
+    <string name="web_title">解析站</string>
+    <string name="subtitle">抖音直播流录制 · 本地落盘</string>
+    <string name="section_flow">录制流程 · 1→4</string>
+    <string name="section_advanced">高级选项（可选）</string>
+    <string name="section_status">录制状态</string>
+    <string name="section_tools">辅助功能</string>
+    <string name="usage_title">使用说明</string>
+    <string name="usage_body">1  解析真实地址\n2  填入真实地址\n3  开始录制\n4  停止并封口</string>
+</resources>

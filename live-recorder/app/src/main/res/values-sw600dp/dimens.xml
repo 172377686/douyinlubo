@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="screen_pad">32dp</dimen>
+    <dimen name="content_width">600dp</dimen>
+    <dimen name="top_extra">36dp</dimen>
+    <dimen name="bottom_extra">40dp</dimen>
+    <dimen name="card_radius">28dp</dimen>
+    <dimen name="card_pad">24dp</dimen>
+    <dimen name="section_gap">18dp</dimen>
+    <dimen name="title_size">32sp</dimen>
+    <dimen name="btn_height">54dp</dimen>
+</resources>
